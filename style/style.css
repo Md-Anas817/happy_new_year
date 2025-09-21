@@ -1,0 +1,426 @@
+
+/* header  styles */
+.header{
+    background:  linear-gradient(
+        0deg,
+        rgb(16, 16, 16) -19.5%,
+        rgba(16, 16, 16, 0) 100%
+    ), url('../new-year-offer-resources/images/banner.png');
+    /* background-image: url('../new-year-offer-resources/images/banner.png'); */
+    max-width: 1140px;
+    height: 600px;
+    /* align-content: center; */
+    /* padding: 177px 344px; */
+    text-align: center;
+    background-color:  #070211; 
+    /* filter: brightness(70%); */
+}
+.banner{
+    width: 220px;
+    font-size: 25px;
+    color: #FFFFFF;
+    /* font-family: Merriweather; */
+    text-align: center;
+}
+.banner-title{
+    color: #FFFFFF;
+    font-size: 65px;
+    width: 500px;
+    font-weight: 600px;
+}
+.header-item{
+    /* text-align: center; */
+    padding: 177px 344px 177px 344px ;
+    width: 632px 246px;
+}
+
+
+/* page-2 styles */
+.page2{
+    text-align: center;
+    width: 802px;
+    height: 806px;
+    /* align-content:center ; */
+    margin: 120px 180px;
+}
+.page2-head{
+    font-size: 88px;
+    font-weight: bold;
+    color: #FF0000;
+}
+.page2-cap{
+    font-size: 24px;
+    font-weight: 600;
+    color: #FF0000;
+    margin-bottom: 0px;
+}
+.page2-cat{
+    font-size: 48px;
+    font-weight: bold;
+    color: #070211;
+    margin: 10px;
+}
+
+
+/* page3 styles */
+.page3{
+    margin-bottom: 50px;
+    text-align: left;
+    background: linear-gradient(
+        0deg,
+        rgb(16, 16, 16) -19.5%,
+        rgba(16, 16, 16, 0) 100%
+    ), url('../new-year-offer-resources/images/Vectorrr.png');
+    max-width: 1140px;
+    height: 600px;
+    display: flex;
+}
+.page3-head{
+    font-size: 64px;
+    font-weight: 700;
+    color: #FFFFFF;
+    width: 500px;
+    padding: 126px;
+    padding-bottom: 0px;
+}
+.page3-contant{
+    font-size: 18px;
+    font-weight: 600;
+    color: #FFFFFF; 
+    opacity: .5;
+    width: 550px;
+    padding-left: 126px;
+    padding-top: 0px;
+}
+.page3-image{
+    width: 350px;
+    height: 460px;
+    padding-right: 100px;
+    padding-top: 65px
+}
+.page3-angcor a{
+    text-decoration: none;
+    font-size: 20px;
+    color: #FFFFFF;
+    font-weight: bold;
+    width: 103px;
+    margin-left: 158px;
+    margin-bottom: 142px;
+    opacity: .8;
+}
+
+
+
+/* page4-styles */
+.page4{
+    background: linear-gradient(
+        0deg,
+        rgb(255, 255, 255) -30%,
+        rgba(255, 123, 123, 0.336) 100%
+    );
+    max-width: 1140px;
+    height: 500px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.page4-contant{
+    /* padding: 100px 385px 100px 385px; */
+    padding-top: 100px;
+}
+.page4-contant p{
+    font-size: 32px;
+    font-weight: 700;
+    margin: 25px;
+}
+.page4-buttom button{
+    font-size: 20px;
+    border: none;
+    color: #FFFFFF;
+    background-color: #FF0000;
+    border-radius: 8px;
+    width: 167px;
+    height: 56px;
+    margin-top: 48px;
+}
+
+
+/* page5 styles */
+.page5{
+    display: flex;
+    max-width: 1140px;
+    height: 470px;
+    padding: 20px;
+}
+/* .page5-coll1{} */
+.page5-coll1 .coll1-head{
+    font-size: 24px;
+    font-weight: 600;
+    color: #FF0000;
+    width: 215px;
+    height: 20px;
+}
+.page5-coll1 .coll1-title{
+    font-size: 48px;
+    font-weight: 700;
+    color: #070211;
+    width: 330px;
+    height: 50px;
+    margin-bottom: 30px;
+}
+.page5-coll1 .coll1-containt{
+    font-size: 20px;
+    color: #070211;
+    opacity: .8;
+    width: 340px;
+    height: 128px;
+    font-weight: 600;
+    margin-right: 10px;
+}
+.page5-coll2 .coll2-img{
+    width: 340px;
+    height: 340px;
+    padding: 40px;
+    border: 15px solid red;
+    border-radius: 260px;
+}
+.page5-coll3{
+    margin-left: 20px;
+}
+.page5-coll3 .coll3-year{
+    font-size: 48px;
+    font-weight: bold;
+    width: 125px;
+    height: 50px;
+    color: #FF0000;
+}
+.page5-coll3 .coll3-containt{
+    font-size: 20px;
+    font-weight: 600;
+    width: 270px;
+    height: 100px;
+    color: #070211;
+    opacity: .8;
+    /* margin-left: 10px; */
+}
+.page5-coll3 .coll3-img{
+    width: 140px;
+    height: 140px;
+}
+
+
+/* page6 styles */
+.page6{
+    /* text-align: center; */
+    max-width: 1140px;
+    height: 990px;
+    background-image: url('../new-year-offer-resources/images/Rectangle\ 2.png');
+    background-repeat: no-repeat;
+    background-position: bottom;
+}
+
+.page6-div1{
+    text-align: center;
+
+}
+.page6-div1 .div6-1-title{
+    font-size: 24px;
+    font-weight: 700;
+    color: #070211;
+    width: 260px;
+    height: 30px;
+}
+.page6-div1 .div6-1-subtitle{
+    font-size: 48px;
+    font-weight: 700;
+    color: #070211;
+    /* width: 400px; */
+    height: 60px;
+}
+.Holiday6{
+    color: #FF0000;
+}
+.page6-div1 .div6-1-content{
+    font-size: 20px;
+    font-weight: 650px;
+    width: 1068px;
+    height: 95px;
+    color: #070211;
+    opacity: 0.8;
+}
+
+.page6-div2{
+    display: flex;
+    justify-content:space-between;
+}
+.page6-div2 .img6-1{
+    width: 700px;
+    height: 566px;
+    margin-top: 120px;
+    
+}
+.page6-div2 .img6-2{
+    width: 320px;
+    height: 320px; 
+    margin-top: 120px;
+}
+
+
+/* page7 styles */
+.page7{
+    max-width: 1140px;
+    height:1160px ;
+    margin-bottom: 50px;
+}
+.div7-1{
+    margin-left: 20px;
+}
+.div7-1 .page7-caption{
+    font-size: 24px;
+    width: 160px;
+    height: 29px;
+    font-weight: 600;
+    color: #FF0000;
+    /* margin-top: 20px; */
+}
+.div7-1 .page7-title{
+    font-size: 48px;
+    font-weight: 700;
+    width: 566px;
+    height: 60px;
+    color: #070211;
+    margin-top: 16px;
+}
+.div7-1 .page7-content{
+    font-size: 20px;
+    font-weight: 600;
+    width: 896px;
+    height: 64px;
+    color: #070211;
+    opacity: .8;
+}
+
+.div7-2{
+    /* margin: 25px; */
+    /* display:inline-table; */
+}
+.div7-2 .img7-1{
+    width: 346px;
+    margin: 13px;
+}
+.div7-2 .img7-2{
+    width: 346px;
+    margin: 13px;
+}
+.div7-2 .img7-3{
+    width: 346px;
+    margin: 13px;
+}
+.div7-2 .img7-4{
+    width: 346px;
+    margin: 13px;
+}
+.div7-2 .img7-5{
+    width: 346px;
+    margin: 13px;
+}
+.div7-2 .img7-6{
+    width: 346px;
+    margin: 13px;
+}
+
+
+/* page8 styles */
+.page8{
+    text-align: center;
+    background-color: #fcdada;
+    max-width: 1140px;
+    height: 616px;
+}
+.page8 .img8-1{
+    width: 150px;
+    height: 150px;
+    margin-top: 80px;
+}
+.page8 .page8-title{
+    font-size: 48px;
+    font-weight: 700;
+    /* width: 600px; */
+    height: 60px;
+    color: #070211;
+}
+.page8 .page8-content{
+    font-size: 20px;
+    font-weight: 600;
+    color: #070211;
+    opacity: 0.8;
+    width: 900px;
+    margin-left: 120px;
+} 
+
+.button{
+    width: 300px;
+    height: 60px;
+    background-color: #FF0000;
+    border: none;
+    border-radius: 60px;
+    font-size: 20px;
+    color: #FFFFFF;
+}
+button:hover{
+    background-color: rgb(112, 3, 3);
+    cursor: pointer;
+}  
+
+
+
+
+/* footer styles */
+footer{
+    background-color: #070211;
+    max-width: 1140px;
+    height: 609px;
+    margin-top: 50px;
+}
+.foot-div1{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 100px;
+    padding-top: 120px;
+}
+.foot-div1 .foot-content{
+    font-size: 24px;
+    color: #FFFFFF;
+    width: 375px;
+    height: 80px;
+}
+.foot-div1 .icon-1{
+    width: 251px;
+    height: 24px;
+    color: #FFFFFF;
+}
+
+.foot-div2{
+    text-align: center;
+}
+.foot-div2 img{
+    margin: 15px;
+    width: 64px;
+    height: 64px;
+}
+.foot-div3{
+    display: flex;
+    justify-content: space-between;
+    margin: 100px;
+}
+.foot-div3 p{
+    font-size: 24px;
+    color: #FFFFFF;
+    width: 295px;
+    height: 29px;
+}
+.foot-div3 .btn{
+    background: none;
+    font-size: 20px;
+    color: #FFFFFF;
+    height: 50px;
+}
